@@ -1,0 +1,48 @@
+{"query": "where is my package, it was supposed to arrive yesterday", "expected": "orders.track_shipment"}
+{"query": "I want my money back for order 5512", "expected": "payments.refund"}
+{"query": "cancel order 8891 before it ships", "expected": "orders.cancel_order"}
+{"query": "what's the status of order A-77120", "expected": "orders.get_order"}
+{"query": "show me my last few orders", "expected": "orders.list_orders"}
+{"query": "ship it to my new apartment instead", "expected": "orders.change_address"}
+{"query": "find the customer with email jane@example.com", "expected": "crm.search_customer"}
+{"query": "update her phone number on file", "expected": "crm.update_customer"}
+{"query": "add this prospect as a new lead", "expected": "crm.create_lead"}
+{"query": "save notes from today's call with Acme", "expected": "crm.log_call"}
+{"query": "charge the customer for the extra warranty", "expected": "payments.charge"}
+{"query": "can I see my invoices from last quarter", "expected": "payments.list_invoices"}
+{"query": "my credit card expired, put a new one on the account", "expected": "payments.update_card"}
+{"query": "did the bank resolve the chargeback yet", "expected": "payments.dispute_status"}
+{"query": "what plan am I on and when does it renew", "expected": "subs.get_subscription"}
+{"query": "upgrade us to the business tier", "expected": "subs.change_plan"}
+{"query": "stop my monthly subscription", "expected": "subs.cancel_subscription"}
+{"query": "open a ticket, the app crashes on login", "expected": "support.create_ticket"}
+{"query": "any update on ticket 3321", "expected": "support.get_ticket"}
+{"query": "this is urgent, get an on-call engineer", "expected": "support.escalate_ticket"}
+{"query": "how do I reset my router settings", "expected": "kb.search_articles"}
+{"query": "how many days do I have to return shoes", "expected": "kb.get_return_policy"}
+{"query": "is the blue jacket in stock", "expected": "inventory.check_stock"}
+{"query": "hold two units for this pending order", "expected": "inventory.reserve_stock"}
+{"query": "show running shoes under $100", "expected": "catalog.search_products"}
+{"query": "specs for SKU 44-210", "expected": "catalog.get_product"}
+{"query": "any openings for a haircut on Friday", "expected": "calendar.find_slots"}
+{"query": "book me at 3pm tomorrow", "expected": "calendar.book_appointment"}
+{"query": "cancel my appointment on Monday", "expected": "calendar.cancel_appointment"}
+{"query": "email the customer the refund confirmation", "expected": "email.send"}
+{"query": "text her that the order shipped", "expected": "sms.send"}
+{"query": "how many reward points do I have", "expected": "loyalty.get_points"}
+{"query": "use my points for a discount on this order", "expected": "loyalty.redeem_points"}
+{"query": "does coupon SAVE20 still work", "expected": "promo.validate_code"}
+{"query": "is this payment likely fraudulent", "expected": "fraud.score_transaction"}
+{"query": "revenue report for the west region last month", "expected": "analytics.sales_report"}
+{"query": "who is Priya's manager", "expected": "hr.lookup_employee"}
+{"query": "I'm locked out of my work account, reset my password", "expected": "it.reset_password"}
+{"query": "reply to this customer in Spanish", "expected": "translate.text"}
+{"query": "will the storm delay deliveries in Chicago", "expected": "weather.forecast"}
+{"query": "refund half of the order since one item was broken", "expected": "payments.refund"}
+{"query": "my order hasn't moved in tracking for 4 days", "expected": "orders.track_shipment"}
+{"query": "downgrade my plan to basic", "expected": "subs.change_plan"}
+{"query": "look up account 99-1203", "expected": "crm.search_customer"}
+{"query": "find laptops from Dell", "expected": "catalog.search_products"}
+{"query": "what's your exchange policy for electronics", "expected": "kb.get_return_policy"}
+{"query": "send the customer a text reminder about the appointment", "expected": "sms.send"}
+{"query": "is the promo code valid for sale items", "expected": "promo.validate_code"}

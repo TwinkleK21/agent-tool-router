@@ -1,0 +1,15 @@
+{"query": "the parcel still says in transit, where is it", "expected": "orders.track_shipment"}
+{"query": "please give me a refund, the item never worked", "expected": "payments.refund"}
+{"query": "can I get my money back on the headphones", "expected": "payments.refund"}
+{"query": "what's the deadline to send back a dress", "expected": "kb.get_return_policy"}
+{"query": "looking for a winter coat in size M", "expected": "catalog.search_products"}
+{"query": "do you have time for an oil change Saturday morning", "expected": "calendar.find_slots"}
+{"query": "send a text to remind him about pickup", "expected": "sms.send"}
+{"query": "pull up the account for Bob Lee", "expected": "crm.search_customer"}
+{"query": "put a hold on three units for order 7781", "expected": "inventory.reserve_stock"}
+{"query": "is this card transaction suspicious", "expected": "fraud.score_transaction"}
+{"query": "switch me to the cheaper plan", "expected": "subs.change_plan"}
+{"query": "I never want to be billed monthly again, end it", "expected": "subs.cancel_subscription"}
+{"query": "how much did we sell in Texas in Q3", "expected": "analytics.sales_report"}
+{"query": "my coupon isn't working at checkout", "expected": "promo.validate_code"}
+{"query": "convert this reply into French", "expected": "translate.text"}

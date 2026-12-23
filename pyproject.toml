@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-tool-router"
+version = "0.1.0"
+description = "Pick the right few tools for an AI agent from a large catalog, lint tool descriptions, and measure recall@k."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Twinkle Kariya" }]
+keywords = ["ai-agents", "mcp", "tool-retrieval", "llm", "evals"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+toolrouter = "toolrouter.cli:main"
+
+[tool.setuptools]
+packages = ["toolrouter"]

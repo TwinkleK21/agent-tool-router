@@ -1,0 +1,361 @@
+[
+  {
+    "name": "crm.search_customer",
+    "description": "Find or look up a customer record or account by name, email, phone number or account number.",
+    "tags": [
+      "crm",
+      "customer"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "crm.update_customer",
+    "description": "Change fields on an existing customer record, such as address, phone or email.",
+    "tags": [
+      "crm",
+      "customer"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "crm.create_lead",
+    "description": "Create a new sales lead for a prospect who is not yet a customer.",
+    "tags": [
+      "crm",
+      "sales"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "crm.log_call",
+    "description": "Record notes from a phone call or meeting on a customer's timeline.",
+    "tags": [
+      "crm",
+      "activity"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "orders.get_order",
+    "description": "Look up a single order by order number and return its items, status and totals.",
+    "tags": [
+      "orders"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "orders.list_orders",
+    "description": "List a customer's recent orders, newest first, with status and order dates.",
+    "tags": [
+      "orders",
+      "history"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "orders.cancel_order",
+    "description": "Cancel an order that has not shipped yet and release its reserved inventory.",
+    "tags": [
+      "orders",
+      "cancel"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "orders.track_shipment",
+    "description": "Get the carrier tracking status and delivery estimate for a shipped package.",
+    "tags": [
+      "shipping",
+      "tracking"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "orders.change_address",
+    "description": "Change the delivery address on an order before it ships.",
+    "tags": [
+      "shipping",
+      "address"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "payments.refund",
+    "description": "Issue a full or partial refund so the customer gets their money back on the original payment method for an order.",
+    "tags": [
+      "payments",
+      "refund"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "payments.charge",
+    "description": "Charge a saved payment method for a new amount, such as an add-on purchase.",
+    "tags": [
+      "payments",
+      "charge"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "payments.list_invoices",
+    "description": "List billing invoices for an account, with amounts, due dates and paid status.",
+    "tags": [
+      "billing",
+      "invoice"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "payments.update_card",
+    "description": "Replace the saved credit card or bank payment method on an account.",
+    "tags": [
+      "billing",
+      "card"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "payments.dispute_status",
+    "description": "Check the status of a chargeback or payment dispute raised by the card issuer.",
+    "tags": [
+      "payments",
+      "chargeback"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "subs.get_subscription",
+    "description": "Show a customer's current subscription plan, renewal date and seat count.",
+    "tags": [
+      "subscription",
+      "plan"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "subs.change_plan",
+    "description": "Upgrade or downgrade a subscription to a different plan tier.",
+    "tags": [
+      "subscription",
+      "upgrade"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "subs.cancel_subscription",
+    "description": "Cancel a recurring subscription at the end of the current billing period.",
+    "tags": [
+      "subscription",
+      "cancel"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "support.create_ticket",
+    "description": "Open a new support ticket describing a customer's problem for the support team.",
+    "tags": [
+      "support",
+      "ticket"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "support.get_ticket",
+    "description": "Read the status, assignee and conversation history of a support ticket.",
+    "tags": [
+      "support",
+      "ticket"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "support.escalate_ticket",
+    "description": "Escalate a support ticket to a senior agent or on-call engineer with a priority.",
+    "tags": [
+      "support",
+      "escalation"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "kb.search_articles",
+    "description": "Search help center articles and policies for answers to how-to questions.",
+    "tags": [
+      "knowledge",
+      "faq"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "kb.get_return_policy",
+    "description": "Return the current return and exchange policy: how many days a customer has to return or exchange items, by product category.",
+    "tags": [
+      "policy",
+      "returns"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "inventory.check_stock",
+    "description": "Check how many units of a product are in stock at each warehouse.",
+    "tags": [
+      "inventory",
+      "stock"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "inventory.reserve_stock",
+    "description": "Hold units of a product for a pending order so they are not sold twice.",
+    "tags": [
+      "inventory",
+      "reserve"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "catalog.search_products",
+    "description": "Search the product catalog to find items to buy (shoes, jackets, laptops and more) by keyword, category, price range or brand.",
+    "tags": [
+      "products",
+      "search"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "catalog.get_product",
+    "description": "Get full details, specifications and price for one product by SKU.",
+    "tags": [
+      "products",
+      "details"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "calendar.find_slots",
+    "description": "Find open appointment time slots and openings for a service, such as a haircut or repair, on a given day.",
+    "tags": [
+      "calendar",
+      "booking"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "calendar.book_appointment",
+    "description": "Book an appointment in an open time slot and send a confirmation.",
+    "tags": [
+      "calendar",
+      "booking"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "calendar.cancel_appointment",
+    "description": "Cancel an existing appointment and free up its time slot.",
+    "tags": [
+      "calendar",
+      "cancel"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "email.send",
+    "description": "Send an email message to a customer or internal recipient.",
+    "tags": [
+      "email",
+      "notify"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "sms.send",
+    "description": "Send a short text message (SMS) to a customer's mobile phone, for example to tell them an order shipped or remind them of an appointment.",
+    "tags": [
+      "sms",
+      "notify"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "loyalty.get_points",
+    "description": "Show a customer's loyalty points balance and reward tier.",
+    "tags": [
+      "loyalty",
+      "rewards"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "loyalty.redeem_points",
+    "description": "Redeem loyalty points for a discount or reward on an order.",
+    "tags": [
+      "loyalty",
+      "rewards"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "promo.validate_code",
+    "description": "Check whether a promo or coupon code is valid and what discount it gives.",
+    "tags": [
+      "promotions",
+      "coupon"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "fraud.score_transaction",
+    "description": "Score a payment transaction for fraud risk before it is approved.",
+    "tags": [
+      "fraud",
+      "risk"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "analytics.sales_report",
+    "description": "Build a sales report of revenue and order counts for a date range and region.",
+    "tags": [
+      "analytics",
+      "report"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "hr.lookup_employee",
+    "description": "Look up an internal employee's team, manager and contact details.",
+    "tags": [
+      "hr",
+      "directory"
+    ],
+    "owner": "internal-tools"
+  },
+  {
+    "name": "it.reset_password",
+    "description": "Start a password reset for an internal employee account.",
+    "tags": [
+      "it",
+      "access"
+    ],
+    "owner": "internal-tools"
+  },
+  {
+    "name": "translate.text",
+    "description": "Translate text between languages for replies to customers.",
+    "tags": [
+      "language",
+      "translate"
+    ],
+    "owner": "commerce-platform"
+  },
+  {
+    "name": "weather.forecast",
+    "description": "Get the weather forecast for a city, used to warn about delivery delays.",
+    "tags": [
+      "weather",
+      "delivery"
+    ],
+    "owner": "commerce-platform"
+  }
+]
